@@ -10,6 +10,7 @@ class StarRating extends StatelessWidget {
     this.size = 22,
   });
 
+
   @override
   Widget build(BuildContext context) {
     return Row(

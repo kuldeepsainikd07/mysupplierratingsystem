@@ -9,6 +9,7 @@ Map<String, SupplierRating> calculateRatings(
     final supplier = row['supplier']?.toString().trim() ?? '';
     if (supplier.isEmpty) continue;
 
+
     ratings.putIfAbsent(
         supplier, () => SupplierRating(supplier));
 

@@ -50,6 +50,7 @@ class SupplierDetailScreen extends StatelessWidget {
       margin: const EdgeInsets.only(bottom: 12),
       child: ListTile(
         leading: CircleAvatar(
+
           backgroundColor: color,
           child: Text(
             value.toString(),

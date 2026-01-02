@@ -16,6 +16,7 @@ class SupplierRating {
         (overdue * 20)) / total;
   }
 
+
   int get stars {
     if (averageScore >= 55) return 5;
     if (averageScore >= 40) return 4;

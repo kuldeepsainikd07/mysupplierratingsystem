@@ -6,6 +6,7 @@ import 'supplier_detail_screen.dart';
 class SupplierListScreen extends StatefulWidget {
   const SupplierListScreen({super.key});
 
+
   @override
   State<SupplierListScreen> createState() => _SupplierListScreenState();
 }
